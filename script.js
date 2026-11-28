@@ -120,7 +120,7 @@ if (contactForm) {
             await new Promise(resolve => setTimeout(resolve, 1500));
             
             // For demonstration: Create a mailto link
-            const mailtoLink = `mailto:kislaya.srivastava@gmail.com?subject=${encodeURIComponent(formData.subject + ' - From ' + formData.name)}&body=${encodeURIComponent(
+            const mailtoLink = `mailto:hi@kislaya.org?subject=${encodeURIComponent(formData.subject + ' - From ' + formData.name)}&body=${encodeURIComponent(
                 `Name: ${formData.name}\n` +
                 `Email: ${formData.email}\n` +
                 `Company: ${formData.company}\n\n` +
@@ -131,7 +131,7 @@ if (contactForm) {
             window.location.href = mailtoLink;
             
             // Show success message
-            formMessage.textContent = 'Your default email client should open. If not, please email directly at kislaya.srivastava@gmail.com';
+            formMessage.textContent = 'Your default email client should open. If not, please email directly at hi@kislaya.org';
             formMessage.className = 'form-message success';
             
             // Reset form
@@ -139,7 +139,7 @@ if (contactForm) {
             
         } catch (error) {
             // Show error message
-            formMessage.textContent = 'Something went wrong. Please email directly at kislaya.srivastava@gmail.com';
+            formMessage.textContent = 'Something went wrong. Please email directly at hi@kislaya.org';
             formMessage.className = 'form-message error';
         } finally {
             // Reset button
@@ -348,7 +348,7 @@ console.log('%c👋 Hey there!', 'font-size: 20px; font-weight: bold; color: #1a
 console.log('%cLooking at the code? I like your style!', 'font-size: 14px; color: #5f6368;');
 console.log('%cThis site is built with vanilla HTML, CSS, and JavaScript.', 'font-size: 14px; color: #5f6368;');
 console.log('%cInterested in working together? Let\'s connect!', 'font-size: 14px; color: #34a853;');
-console.log('%ckislaya.srivastava@gmail.com', 'font-size: 14px; font-weight: bold; color: #1a73e8;');
+console.log('%chi@kislaya.org', 'font-size: 14px; font-weight: bold; color: #1a73e8;');
 
 // ===================================
 // Performance Monitoring (Optional)
