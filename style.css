@@ -1317,6 +1317,20 @@ a:hover {
     margin-bottom: 4px;
 }
 
+.footer-business {
+    color: var(--light-gray);
+    font-size: 0.9rem;
+}
+
+.footer-business a {
+    color: var(--light-gray);
+    text-decoration: underline;
+}
+
+.footer-business a:hover {
+    color: var(--primary-light);
+}
+
 /* ===================================
    Scroll to Top Button
    =================================== */
