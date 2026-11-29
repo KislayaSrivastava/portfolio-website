@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CostNudge Privacy Policy | Kislaya Consulting Services</title>
+    <meta name="description" content="Privacy policy for CostNudge, the AWS cost watcher for Windows by Kislaya Consulting Services.">
+    <link rel="canonical" href="https://kislaya.org/costnudge/privacy/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/apps.css">
+    <!-- No analytics or trackers on this page, in keeping with the policy below. -->
+</head>
+<body>
+    <header>
+        <div class="bar">
+            <a class="brand" href="/costnudge/">Cost<span>Nudge</span></a>
+            <nav class="links" aria-label="CostNudge">
+                <a href="/apps/">All apps</a>
+                <a href="/costnudge/privacy/" aria-current="page">Privacy</a>
+                <a href="/support/">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <p class="eyebrow">Privacy policy</p>
+        <h1>CostNudge privacy policy</h1>
+        <p class="updated">Last updated: 29 November 2026</p>
+
+        <div class="summary">
+            <p><strong>In short:</strong> CostNudge talks only to AWS, using credentials that stay on your PC. We never see your credentials, your AWS account or your cost data.</p>
+        </div>
+
+        <p>CostNudge is an AWS cost watcher for Windows, published by Kislaya Consulting Services ("we"), a sole proprietorship of Kislaya Srivastava, Bengaluru, India. CostNudge is in development. This policy describes how it is being built, and it will be reviewed before the app is released.</p>
+
+        <h2>Your AWS credentials</h2>
+        <ul>
+            <li>CostNudge needs an AWS access key to read your cost data. We recommend a dedicated IAM user or role with <strong>read-only</strong> billing permissions, and nothing else.</li>
+            <li>Your credentials are stored <strong>only on your PC</strong>, protected by Windows, and are used only to sign requests to AWS.</li>
+            <li>Your credentials are never sent to us or to anyone other than AWS.</li>
+        </ul>
+
+        <h2>What CostNudge reads from AWS</h2>
+        <ul>
+            <li>Cost and usage figures for your account, such as month-to-date spend, forecast spend and spend by service.</li>
+            <li>Your AWS account ID, so it can show which account the figures belong to.</li>
+        </ul>
+        <p>CostNudge requests this data directly from AWS over an encrypted connection. AWS handles these requests under its own privacy notice. AWS may charge for some cost-data API requests, so CostNudge limits how often it refreshes.</p>
+
+        <h2>What CostNudge stores</h2>
+        <ul>
+            <li>Your settings, such as your spend limit, alert thresholds and refresh interval.</li>
+            <li>The most recent cost figures, so the tray can show them without asking AWS again.</li>
+        </ul>
+        <p>All of this is saved <strong>only on your PC</strong>, in the app's own data folder. When the app comes from the Microsoft Store, the folder is inside your Windows user profile and is removed when you uninstall the app.</p>
+
+        <h2>What CostNudge does not do</h2>
+        <ul>
+            <li>It does not send your data, credentials or usage to us or to any server other than AWS.</li>
+            <li>There's no CostNudge account to sign up for, and no advertising, analytics or tracking.</li>
+            <li>It does not create, change or delete anything in your AWS account.</li>
+            <li>We don't receive, sell or share your data, because we never have it.</li>
+        </ul>
+
+        <h2>Purchases and subscriptions</h2>
+        <p>If you subscribe through the Microsoft Store, Microsoft processes the payment and manages the subscription under its own privacy statement. We don't receive your payment details.</p>
+
+        <h2>Children</h2>
+        <p>CostNudge is meant for people who manage AWS accounts. It doesn't knowingly collect any information from anyone, including children.</p>
+
+        <h2>Changes</h2>
+        <p>If this policy changes, the new version will be published at this address with a new "Last updated" date.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about privacy: <a href="mailto:helpdesk@kislaya.org?subject=CostNudge%20privacy">helpdesk@kislaya.org</a></p>
+    </main>
+
+    <footer>
+        <div class="bar">
+            <span>Kislaya Consulting Services &middot; Bengaluru, Karnataka, India &middot; GSTIN: 29BTHPS6890P1ZD</span>
+            <a href="mailto:helpdesk@kislaya.org">helpdesk@kislaya.org</a>
+        </div>
+    </footer>
+</body>
+</html>
